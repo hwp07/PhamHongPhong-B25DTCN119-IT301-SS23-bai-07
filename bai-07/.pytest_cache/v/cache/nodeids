@@ -1,0 +1,7 @@
+[
+  "test_doi_chieu_ghep.py::test_ban_doi_chieu_khong_ghep_mot_gia_voi_chinh_no",
+  "test_doi_chieu_ghep.py::test_chap_nhan_moi_cap_dung",
+  "test_doi_chieu_ghep.py::test_ham_luon_tra_none_va_ham_tra_cap_dau",
+  "test_doi_chieu_ghep.py::test_kich_ban_cua_de",
+  "test_doi_chieu_ghep.py::test_tu_choi_cap_khong_hop_le"
+]
